@@ -16,14 +16,7 @@ saving file with given data_format till given page_number
 In terminal
 example of run: 
     python3 main.py json 10
-
     number validation, data conversion csv/json
-
-new branch for new feature and merge to master only when its ready
-
-arguments for CLI 1
-data conversion 2
-
 '''
 
 
@@ -31,7 +24,7 @@ if len(sys.argv)<= 2 or len(sys.argv)>3:
     print(len(sys.argv))
     sys.exit("2 command-line arguments must be provided \n please write a command like: python3 <filename.py> json/scv page_number")
     
-# the arguments should be - json/csv and pagenumber 
+# the arguments should be - json/csv and page_number 
 try:
     int(sys.argv[2])
     page_num = int(sys.argv[2])
